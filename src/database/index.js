@@ -1,12 +1,12 @@
-import { Client } from "pg";
+import { Client } from 'pg';
 
 const database = new Client(
-  process.env.NODE_ENV === "test"
+  process.env.NODE_ENV === 'test'
     ? {
-        user: "",
-        host: "",
-        database: "",
-        password: "",
+        user: '',
+        host: '',
+        database: '',
+        password: '',
         port: 5432,
       }
     : {
